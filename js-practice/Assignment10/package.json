@@ -1,0 +1,15 @@
+{
+  "name": "assignment-10-api-endpoints",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "server:q1": "json-server --watch q1/db.json --host 127.0.0.1 --port 3001",
+    "server:q2": "json-server --watch q2/db.json --host 127.0.0.1 --port 3002",
+    "server:q3": "json-server --watch q3/db.json --host 127.0.0.1 --port 3003",
+    "server:q4": "json-server --watch q4/db.json --host 127.0.0.1 --port 3004",
+    "server:q5": "json-server --watch q5/db.json --host 127.0.0.1 --port 3005",
+    "server:q6": "json-server --watch q6/db.json --host 127.0.0.1 --port 3006",
+    "serve": "http-server . -a 127.0.0.1 -p 8080 -c-1"
+  },
+  "devDependencies": { "http-server": "^14.1.1", "json-server": "^0.17.4" }
+}

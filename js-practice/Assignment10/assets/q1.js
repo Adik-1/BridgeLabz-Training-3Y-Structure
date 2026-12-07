@@ -1,0 +1,3 @@
+const api="http://127.0.0.1:3001/products";const results=$("#results"),notice=$("#notice");
+function search(value=""){notice.text("Loading products…");results.empty();$.ajax({url:api,data:{q:value}}).done(items=>{notice.text(items.length?`${items.length} product${items.length>1?"s":""} found`:'No products found');results.html(items.map(p=>`<article class="card product"><img src="${p.image}" alt="${p.name}"><div><strong>${p.name}</strong><p>₹${p.price.toLocaleString("en-IN")}</p></div></article>`).join(""))}).fail(()=>notice.addClass("error").text("Could not load products. Is Q1 server running on port 3001?"));}
+$("#search").on("input",e=>search(e.target.value));search();
